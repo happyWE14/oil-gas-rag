@@ -279,7 +279,6 @@ Audited on 2026-08-03:
 - The generic RAG endpoint is intentionally document-scoped and has no corpus-wide ranking or access-control layer.
 - No copyrighted paper corpus, database dump, embedding dump, or model output log is included.
 - No benchmark currently proves Recall@K, faithfulness, latency, or cost improvements.
-- The repository has no license until ownership and third-party asset rights are clarified.
 
 ## Optional custom document RAG
 
