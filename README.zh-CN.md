@@ -280,7 +280,6 @@ npm run dev
 - 通用 RAG 接口仍限定单个文档，尚未实现跨文档排序、多租户隔离和访问控制；
 - 仓库不包含论文 PDF、数据库导出、向量导出、模型输出日志或真实业务数据；
 - 当前没有 Recall@K、Faithfulness、延迟、成本等评测结论；
-- 在确认代码、截图和第三方资产权属前，不添加 License。
 
 ## 可选的自定义文档 RAG
 
@@ -328,4 +327,4 @@ curl -X POST http://localhost:8080/api/rag/query \
 
 ## License
 
-当前没有授予开源许可证。只有在代码、截图与第三方资产权属确认后才应添加。
+本项目采用 Apache License 2.0 许可证，详见 LICENSE 文件。
