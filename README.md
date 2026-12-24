@@ -327,4 +327,4 @@ See [CUSTOMIZING_RAG.md](docs/CUSTOMIZING_RAG.md) for legal, medical, finance, e
 
 ## License
 
-No license is currently granted. Add one only after confirming ownership of the code, screenshots, and any third-party assets.
+This project is licensed under the Apache License 2.0. See the LICENSE file for details.
